@@ -13,5 +13,6 @@ I've tested Glim against the following awesome applications:
 * [Harbor](https://github.com/doncicuto/glim/wiki/Examples-Harbor)
 * [Kanboard](https://github.com/doncicuto/glim/wiki/Examples-Kanboard)
 * [Portainer Community Edition](https://github.com/doncicuto/glim/wiki/Examples---Portainer-Community-Edition)
+* [Rancher](https://github.com/doncicuto/glim/wiki/Examples-Rancher)
 
 Click on the links above for sample configurations for all these applications. More applications to be added soon, please open a discussion if you want to suggest more applications or an issue if Glim is not working for you.
