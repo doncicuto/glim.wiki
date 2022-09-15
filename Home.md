@@ -36,7 +36,7 @@ Visit the [Docker](https://github.com/doncicuto/glim/wiki/Docker) section to kno
 
 ## REST API
 
-Glim comes with a [REST API](/docs/rest.md),that you can use right away using Swagger.
+Glim comes with a [REST API](https://github.com/doncicuto/glim/wiki/REST-API),that you can use right away using Swagger.
 
 ## Other topics 
 
