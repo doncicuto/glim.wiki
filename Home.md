@@ -37,3 +37,4 @@ Visit the [Docker](https://github.com/doncicuto/glim/wiki/Docker) section to kno
 ## Other topics 
 
 * [CSV files to create/remove users and/or groups](https://github.com/doncicuto/glim/wiki/Other-Topics.-Use-CSV-files-to-create-remove-users-and-or-groups)
+* [Using LDAP clients for testing](https://github.com/doncicuto/glim/wiki/Other-Topics.-Using-LDAP-clients-for-testing)
