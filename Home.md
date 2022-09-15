@@ -11,6 +11,7 @@ Use the following links or the sidebar for examples and detailed descriptions fo
 * [Configuration file](https://github.com/doncicuto/glim/wiki/About-Glim.-Configuration-file)
 * [LDAP Tree](https://github.com/doncicuto/glim/wiki/About-Glim.-LDAP-Tree)
 * [Server logging](https://github.com/doncicuto/glim/wiki/About-Glim.-Server-logging)
+* [User roles](https://github.com/doncicuto/glim/wiki/About-Glim.-User-types-(roles))
 
 ## Configuration examples
 
