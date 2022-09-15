@@ -6,4 +6,4 @@ Use the following links or the sidebar for examples and detailed descriptions fo
 
 ## Configuration examples
 
-* Gitea
+* [Gitea](https://github.com/doncicuto/glim/wiki/Gitea-configuration)
