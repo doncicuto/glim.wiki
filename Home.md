@@ -9,8 +9,10 @@ Use the following links or the sidebar for examples and detailed descriptions fo
 
 * [Environment variables](https://github.com/doncicuto/glim/wiki/About-Glim.-Environment-variables)
 * [Configuration file](https://github.com/doncicuto/glim/wiki/About-Glim.-Configuration-file)
-## Configuration examples
 * [LDAP Tree](https://github.com/doncicuto/glim/wiki/About-Glim.-LDAP-Tree)
+* [Server logging](https://github.com/doncicuto/glim/wiki/About-Glim.-Server-logging)
+
+## Configuration examples
 
 I've tested Glim against the following awesome applications:
 
