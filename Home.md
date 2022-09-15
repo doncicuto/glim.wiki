@@ -9,3 +9,4 @@ Use the following links or the sidebar for examples and detailed descriptions fo
 * [Gitea](https://github.com/doncicuto/glim/wiki/Gitea-configuration)
 * [Gitlab Community Edition](https://github.com/doncicuto/glim/wiki/Examples---Gitlab-Community-Edition)
 * [Harbor](https://github.com/doncicuto/glim/wiki/Examples-Harbor)
+* [Kanboard](https://github.com/doncicuto/glim/wiki/Examples-Kanboard)
