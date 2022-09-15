@@ -20,3 +20,7 @@ Click on the links above for sample configurations for all these applications. M
 ## Docker image
 
 Visit the [Docker](https://github.com/doncicuto/glim/wiki/Docker) section to know more about the image and how to use it to test Glim
+
+## Other topics 
+
+* [CSV files to create/remove users and/or groups](https://github.com/doncicuto/glim/wiki/Other-Topics.-Use-CSV-files-to-create-remove-users-and-or-groups)
