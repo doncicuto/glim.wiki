@@ -16,3 +16,7 @@ I've tested Glim against the following awesome applications:
 * [Rancher](https://github.com/doncicuto/glim/wiki/Examples-Rancher)
 
 Click on the links above for sample configurations for all these applications. More applications to be added soon, please open a discussion if you want to suggest more applications or an issue if Glim is not working for you.
+
+## Docker image
+
+Visit the [Docker](https://github.com/doncicuto/glim/wiki/Docker) section to know more about the image and how to use it to test Glim
