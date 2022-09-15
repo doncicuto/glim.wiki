@@ -7,3 +7,4 @@ Use the following links or the sidebar for examples and detailed descriptions fo
 ## Configuration examples
 
 * [Gitea](https://github.com/doncicuto/glim/wiki/Gitea-configuration)
+* [Gitlab Community Edition](https://github.com/doncicuto/glim/wiki/Examples---Gitlab-Community-Edition)
