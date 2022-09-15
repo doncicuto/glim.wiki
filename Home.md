@@ -4,6 +4,10 @@ Glim is a simple identity access management system that speaks some LDAP and is 
 
 Use the following links or the sidebar for examples and detailed descriptions for many topics.
 
+## About Glim 
+
+* [Environment variables](https://github.com/doncicuto/glim/wiki/Environment-variables)
+
 ## Configuration examples
 
 I've tested Glim against the following awesome applications:
