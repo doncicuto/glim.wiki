@@ -1,5 +1,3 @@
-# REST API
-
 The API documentation is accesible visiting `https://yourserver:1323/swagger/index.html`.
 
 > Note: you may have to add your CA.pem file to your trusted certificates so your browser doesn't complain about security.
