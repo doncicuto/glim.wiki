@@ -1,11 +1,10 @@
-# Welcome to the Glim wiki!
+# Welcome to the Glim wiki
 
 Glim is a simple identity access management system that speaks some LDAP and is written in Go. Glim stands for Golang LDAP Identity Management 😄
 
 Use the following links or the sidebar for examples and detailed descriptions for many topics.
 
-## About Glim 
-
+## About Glim
 
 * [Environment variables](https://github.com/doncicuto/glim/wiki/About-Glim.-Environment-variables)
 * [Configuration file](https://github.com/doncicuto/glim/wiki/About-Glim.-Configuration-file)
@@ -17,12 +16,12 @@ Use the following links or the sidebar for examples and detailed descriptions fo
 
 I've tested Glim against the following awesome applications:
 
-* [Gitea](https://github.com/doncicuto/glim/wiki/Gitea-configuration)
-* [Gitlab Community Edition](https://github.com/doncicuto/glim/wiki/Examples---Gitlab-Community-Edition)
-* [Harbor](https://github.com/doncicuto/glim/wiki/Examples-Harbor)
-* [Kanboard](https://github.com/doncicuto/glim/wiki/Examples-Kanboard)
-* [Portainer Community Edition](https://github.com/doncicuto/glim/wiki/Examples---Portainer-Community-Edition)
-* [Rancher](https://github.com/doncicuto/glim/wiki/Examples-Rancher)
+* [Gitea](https://github.com/doncicuto/glim/wiki/Examples.-Gitea)
+* [Gitlab Community Edition](https://github.com/doncicuto/glim/wiki/Examples.-Gitlab-CE)
+* [Harbor](https://github.com/doncicuto/glim/wiki/Examples.-Harbor)
+* [Kanboard](https://github.com/doncicuto/glim/wiki/Examples.-Kanboard)
+* [Portainer Community Edition](https://github.com/doncicuto/glim/wiki/Examples.-Portainer-CE)
+* [Rancher](https://github.com/doncicuto/glim/wiki/Examples.-Rancher)
 
 Click on the links above for sample configurations for all these applications. More applications to be added soon, please open a discussion if you want to suggest more applications or an issue if Glim is not working for you.
 
@@ -38,7 +37,7 @@ Visit the [Docker](https://github.com/doncicuto/glim/wiki/Docker) section to kno
 
 Glim comes with a [REST API](https://github.com/doncicuto/glim/wiki/REST-API),that you can use right away using Swagger.
 
-## Other topics 
+## Other topics
 
 * [CSV files to create/remove users and/or groups](https://github.com/doncicuto/glim/wiki/Other-Topics.-Use-CSV-files-to-create-remove-users-and-or-groups)
 * [Using LDAP clients for testing](https://github.com/doncicuto/glim/wiki/Other-Topics.-Using-LDAP-clients-for-testing)
