@@ -1,4 +1,4 @@
-## Environment variables
+# Environment variables
 
 Glim can use the following environment variables. The same variables can be set using command flags or using a configuration file.
 
@@ -14,6 +14,14 @@ Glim can use the following environment variables. The same variables can be set 
 | GLIM_LDAP_ADDR | No | Listen address for our LDAP server | :1636 |
 | GLIM_LDAP_SIZE_LIMIT | No | Max number of entries that should be returned from a search | 500 |
 | GLIM_SERVER | No | Glim Rest API address for Glim commands | `https://127.0.0.1:1323` |
+| GLIM_POSTGRES_HOST | No | PostgreSQL server address | - |
+| GLIM_POSTGRES_PORT | No | PostgreSQL server listening port | 5432 |
+| GLIM_POSTGRES_USER | No | PostgreSQL user for database connection | postgres |
+| GLIM_POSTGRES_PASSWORD | No | PostgreSQL password for database connection | - |
+| GLIM_POSTGRES_DB | No | PostgreSQL database name for database connection | glim |
+| GLIM_POSTGRES_ROOT_CA | No | Path of the file containing PostgreSQL CA pem file | - |
+| GLIM_POSTGRES_CLIENT_CERT | No | Path of the file containing PostgreSQL client certificate pem file | - |
+| GLIM_POSTGRES_CLIENT_KEY | No | Path of the file containing PostgreSQL client key file | - |
 | GLIM_BADGERDB_STORE | No | Directory path for BadgerDB Key Value store | /tmp/kv |
 | GLIM_INITIAL_ADMIN_PASSWD | No | Initial password for the admin account | - |
 | GLIM_INITIAL_SEARCH_PASSWD | No | Initial password for the search account | - |

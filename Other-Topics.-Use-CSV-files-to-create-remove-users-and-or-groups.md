@@ -1,4 +1,4 @@
-## Glim - Create or remove users or groups using CSV files
+# Glim - Create or remove users or groups using CSV files
 
 You can create users from a CSV file for easier management.
 
