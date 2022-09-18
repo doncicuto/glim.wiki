@@ -28,7 +28,7 @@ Click on the links above for sample configurations for all these applications. M
 
 ## Deployment scenarios
 
-Visit the [Deployment scenarios](https://github.com/doncicuto/glim/wiki/Deployment-scenarios) to know more about how to use Glim.
+Visit the [Deployment scenarios](https://github.com/doncicuto/glim/wiki/Deployment-scenarios) to know more about how to use Glim and what services can be connected to (Postgres, Redis...).
 
 ## Docker image
 

@@ -22,6 +22,10 @@ Glim can use the following environment variables. The same variables can be set 
 | GLIM_POSTGRES_ROOT_CA | No | Path of the file containing PostgreSQL CA pem file | - |
 | GLIM_POSTGRES_CLIENT_CERT | No | Path of the file containing PostgreSQL client certificate pem file | - |
 | GLIM_POSTGRES_CLIENT_KEY | No | Path of the file containing PostgreSQL client key file | - |
+| GLIM_REDIS_HOST | No | Redis server address | - |
+| GLIM_REDIS_PORT | No | Redis server listening port | 6379 |
+| GLIM_REDIS_PASSWORD | No | Redis password if set | - |
+| GLIM_REDIS_DB_INDEX | No | Redis DB Index if set | 0 |
 | GLIM_BADGERDB_STORE | No | Directory path for BadgerDB Key Value store | /tmp/kv |
 | GLIM_INITIAL_ADMIN_PASSWD | No | Initial password for the admin account | - |
 | GLIM_INITIAL_SEARCH_PASSWD | No | Initial password for the search account | - |
