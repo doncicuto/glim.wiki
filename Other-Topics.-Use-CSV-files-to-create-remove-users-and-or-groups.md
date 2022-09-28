@@ -9,15 +9,15 @@ glim csv users create -f /tmp/test.csv
 If you want to create users you must use a CSV file with the following header row:
 
 ```bash
-username,firstname,lastname,email,password,ssh_public_key,manager,readonly,locked,groups
+username,firstname,lastname,email,password,ssh_public_key,jpeg_photo,manager,readonly,locked,groups
 ```
 
 Then add a row for each user that you want to create
 
 ```bash
-username,firstname,lastname,email,password,ssh_public_key,manager,readonly,locked,groups
-"gumball","Gumball","Watterson","gumbal@example.org","test","",true,false,false,"devel"
-"anais","Anais","Watterson","anais@example.org",,,false,false,false,"devel,gitea-admins"
+username,firstname,lastname,email,password,ssh_public_key,jpeg_photo,manager,readonly,locked,groups
+"gumball","Gumball","Watterson","gumbal@example.org","test",,,true,false,false,"devel"
+"anais","Anais","Watterson","anais@example.org",,,,false,false,false,"devel,gitea-admins"
 ```
 
 Don't use spaces before or after commas. You can set boolean values without quotes. Remember that you can use a string with group names separated by commas to set memberships. Use blanks between commas if you don't want to set those fields.
