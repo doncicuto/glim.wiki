@@ -1,4 +1,4 @@
-# Apche Guacamole
+# Apache Guacamole
 
 Guacamole is an HTML5 web application that provides access to desktop environments using remote desktop protocols (such as VNC or RDP). This page shows how you can configure Apache Guacamole to authenticate users and add remote desktop configurations with Glim. [Apache Guacamole's documentation](https://guacamole.apache.org/doc/gug/ldap-auth.html) provides full information about LDAP configuration. Here we offer a full example where Glim is used to store users that are authenticated and guacConfigGroups that specify how remote desktops are set. In this example, MySQL is not used, only Glim.
 
