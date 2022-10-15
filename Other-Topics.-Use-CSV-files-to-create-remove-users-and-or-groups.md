@@ -39,15 +39,17 @@ glim csv groups create -f /tmp/test.csv
 If you want to create groups you must use a CSV file with the following header row:
 
 ```bash
-name,description,members
+name,description,members,guac_config_protocol,guac_config_parameters
 ```
 
-Then add a row for each group that you want to create
+Then add a row for each group that you want to create. 
+
+Columns guac_config_protocol and guac_config_parameters are used to add Apache Guacamole settings for remote connections. The protocol (vnc, ssh, rdp...) is set using guac_config_protocol. Guacamole configuration parameters like host, port, password and other specific settings are set using a comma-separated list. You'll find a list of these parameters in [Apache Guacamole's documentation](https://guacamole.apache.org/doc/gug/configuring-guacamole.html)
 
 ```bash
-name,description,members
-"devel","Developers","saul,kim"
-"admins","Administratos","kim"
+"name,description,members,guac_config_protocol,guac_config_parameters"
+"devel","Developers","saul,kim","",""
+"admins","Administratos","kim","vnc","host=127.0.0.1,port=5901,password=secret"
 ```
 
 Don't use spaces before or after commas. You can use a string with group members (usernames) separated by commas. Use blanks between commas if you don't want to set those fields.

@@ -23,6 +23,7 @@ I've tested Glim against the following awesome applications:
 * [Portainer Community Edition](https://github.com/doncicuto/glim/wiki/Examples.-Portainer-CE)
 * [Rancher](https://github.com/doncicuto/glim/wiki/Examples.-Rancher)
 * [OpenNebula](https://github.com/doncicuto/glim/wiki/Examples.-OpenNebula)
+* [Apache Guacamole]()
 
 Click on the links above for sample configurations for all these applications. More applications to be added soon, please open a discussion if you want to suggest more applications or an issue if Glim is not working for you.
 
