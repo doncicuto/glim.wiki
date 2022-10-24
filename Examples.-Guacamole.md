@@ -2,15 +2,14 @@
 
 Guacamole is an HTML5 web application that provides access to desktop environments using remote desktop protocols (such as VNC or RDP). This page shows how you can configure Apache Guacamole to authenticate users and add remote desktop configurations with Glim. [Apache Guacamole's documentation](https://guacamole.apache.org/doc/gug/ldap-auth.html) provides full information about LDAP configuration. Here we offer a full example where Glim is used to store users that are authenticated and guacConfigGroups that specify how remote desktops are set. In this example, MySQL is not used, only Glim.
 
-> NOTE: Glim cannot talk with Apache Guacamole using TLS (see issue #72) so we'll use Glim LDAP without encryption using --no-tls-ldap flag
+> NOTE: Glim cannot talk with Apache Guacamole using TLS (see issue #72) so we'll use Glim LDAP without encryption using --ldap-no-tls flag
 
 > NOTE: Glim must be started with --guacamole flag to show Guacamole information when we create, read or update groups
 
 This a sample Glim server start:
 
 ```bash
- GLIM_API_SECRET="secret"  ./glim server start --no-tls-ldap --guacamole
-
+ GLIM_API_SECRET="secret"  ./glim server start --ldap-no-tls --guacamole
 ```
 
 Following documentation we'll use Docker to launch Guacd and Guacamole
