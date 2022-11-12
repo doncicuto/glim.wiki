@@ -4,14 +4,16 @@ Glim can use the following environment variables. The same variables can be set 
 
 | Variable | Required | Description | Default value if not set |
 |----------|----------|-------------|--------------------------|
-| GLIM_API_ADDR | No | Listen address for our REST API server | :1323 |
+| GLIM_API_ADDR | No | Listen address for our REST API server | - |
+| GLIM_API_PORT | No | Port for our REST API server | 1323 |
 | GLIM_API_SECRET | Yes | A secret string to be used with JWT tokens | - |
 | GLIM_API_ACCESS_TOKEN_EXPIRY_TIME | No | Number of seconds for access token expiration |  3600 seconds |
 | GLIM_API_REFRESH_TOKEN_EXPIRY_TIME | No | Number of seconds for refresh token expiration | 3 days |
 | GLIM_API_MAX_DAYS_RELOGIN | No | Number of days that we can use refresh tokens without log in again | 7 days |
 | GLIM_SQLITE_DB | No | SQLite database file name that stores our users and groups | $HOME/.glim/glim.db |
 | GLIM_LDAP_DOMAIN | No | Our ldap domain | example.org |
-| GLIM_LDAP_ADDR | No | Listen address for our LDAP server | :1636 |
+| GLIM_LDAP_ADDR | No | Listen address for our LDAP server | - |
+| GLIM_LDAP_PORT | No | Port for our LDAP server | 1636 |
 | GLIM_LDAP_SIZE_LIMIT | No | Max number of entries that should be returned from a search | 500 |
 | GLIM_LDAP_NO_TLS | No | Don't use TLS with LDAP server | false |
 | GLIM_SERVER | No | Glim Rest API address for Glim commands | `https://127.0.0.1:1323` |
