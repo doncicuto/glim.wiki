@@ -36,6 +36,7 @@ Glim can use the following environment variables. The same variables can be set 
 | GLIM_INITIAL_USERS_PASSWORD | No | Password for initial users | glim |
 | GLIM_LOG_SQL | No | Enable SQL queries logging | false |
 | GLIM_GUACAMOLE | No | Enable Apache Guacamole support | false |
+| GLIM_TLSCACERT | No | TLS CA certificate path | $HOME/.glim/ca.pem |
 | GLIM_TLSCERT | No | TLS server certificate path | $HOME/.glim/server.pem |
 | GLIM_TLSKEY | No | TLS server private key path | $HOME/.glim/server.key |
 | GLIM_AUTOCERT_CA | No | Name for our fake CA for auto-generated certificates | Acme Co Fake CA |
